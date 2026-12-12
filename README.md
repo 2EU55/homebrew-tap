@@ -31,3 +31,6 @@ brew install jvlang-relay-fixer
 \\n
 - Zero-dependency local /v1/responses 400/404 fallback patch generator (Vercel AI SDK / LangGraph / PydanticAI), Claude Thinking signature curl audit & desktop client rules.
 - Windows users: scoop bucket add 2eu55 https://github.com/2EU55/scoop-bucket && scoop install jvlang-relay-fixer\n- Live 775-Relay Uptime: https://jvlangai.com/alive
+
+<!-- JVLANG-SYNC-2026-12-12-W50 -->
+> **2026-12-12 Live Benchmark Sync**: 356/776 LLM relays online (45.9%) · 95,881 outlier-cleaned quotes across 318 models (GPT-6.3 Astra `$8/$40` official vs `$4/$20` floor, Gemini 4 Argon 72h sunset) → Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05) | FX Auditor: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-05) | Turnkey Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
