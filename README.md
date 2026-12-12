@@ -1,14 +1,25 @@
-﻿# 2EU55 Homebrew Tap — LLM API Relay Uptime CLI (jvlangai.com)
+# 2EU55 Homebrew Tap — LLM API Relay Reachability & Config CLI (jvlangai.com)
 
-> **2026-12-11 Live Benchmark**: Out of **775** monitored third-party LLM API relays, only **360 (46.5%)** are online today and **413 (53.3%)** have been unreachable for 3+ consecutive days. Always verify live green status before recharging at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=homebrew_tap&utm_campaign=g1030-20).
+Zero-dependency macOS / Linux Homebrew tap for inspecting daily LLM API relay homepage reachability and fixing common `/v1/responses` 400/404 client errors locally (zero API key upload).
 
-## Install
+> **2026-12-12 Live Reachability Snapshot (`alive.json`)**: **776** monitored third-party relays — **356** stable reachable, **7** newly unreachable this week, **410** consecutive outage alerts, **3** insufficient evidence.
+> **Boundary Statement**: Official homepage reachability does **not** guarantee API call success, billing consistency, or fund safety; a single outage does not equal runaway. Never paste real API keys into any web tool.
+
+## Quick Entry (Core Tools)
+
+- **Live Reachability Board (check before top-up)**: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-20)
+- **Balance-to-CNY Converter (hypothetical billing math)**: [jvlangai.com/guides/api-cost#calculator](https://jvlangai.com/guides/api-cost?utm_source=github&utm_campaign=g1030-20#calculator)
+- **Relay Rate & Multiplier Auditor**: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-20)
+- **Workflow Relay Configurator (n8n / Dify / Open WebUI)**: [jvlangai.com/tools/workflow-relay-config](https://jvlangai.com/tools/workflow-relay-config?utm_source=github&utm_campaign=g1030-20)
+
+## Install via Homebrew
 
 ```bash
-brew install 2EU55/tap/jvlang-relay
+brew tap 2EU55/tap
+brew install jvlang-relay
 ```
 
-## Usage
+### Usage (`jvlang-relay`)
 
 ```bash
 jvlang-relay summary
@@ -16,21 +27,28 @@ jvlang-relay check 128api
 jvlang-relay top claude -limit 10
 ```
 
-## Also Available
+## Formula 2: `jvlang-relay-fixer`
 
-- **Go Module (pkg.go.dev)**: `go install github.com/2EU55/jvlang-relay-go/cmd/jvlang-relay@v0.1.0`
-- **Zero-Install Remote HTTP MCP**: `claude mcp add --transport http jvlang https://jvlangai.com/mcp`
-- **Interactive Web Error & curl Converter**: https://2eu55.github.io/jvlang-relay-go/
+Local `/v1/responses` 400/404 fallback patch generator & client troubleshooting CLI (no key upload):
 
-
-## New Formula: jvlang-relay-fixer (v0.1.0 · 2026-12-11)
-
-\ash
+```bash
 brew tap 2EU55/tap
 brew install jvlang-relay-fixer
-\\n
-- Zero-dependency local /v1/responses 400/404 fallback patch generator (Vercel AI SDK / LangGraph / PydanticAI), Claude Thinking signature curl audit & desktop client rules.
-- Windows users: scoop bucket add 2eu55 https://github.com/2EU55/scoop-bucket && scoop install jvlang-relay-fixer\n- Live 775-Relay Uptime: https://jvlangai.com/alive
+jvlang-relay-fixer summary
+```
 
-<!-- JVLANG-SYNC-2026-12-12-W50 -->
-> **2026-12-12 Live Benchmark Sync**: 356/776 LLM relays online (45.9%) · 95,881 outlier-cleaned quotes across 318 models (GPT-6.3 Astra `$8/$40` official vs `$4/$20` floor, Gemini 4 Argon 72h sunset) → Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05) | FX Auditor: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-05) | Turnkey Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
+## Alternative Self-Serve Install Options
+
+- **npx (Node 18+, zero global install)**: `npx -y github:2EU55/jvlang-relay-cli summary`
+- **Windows Scoop**: `scoop bucket add 2eu55 https://github.com/2EU55/scoop-bucket && scoop install jvlang-relay`
+- **Go Module**: `go install github.com/2EU55/jvlang-relay-go/cmd/jvlang-relay@v0.1.0`
+- **Remote Read-Only HTTP MCP**: `claude mcp add --transport http jvlang https://jvlangai.com/mcp`
+
+## Disclosure & Contact
+
+- Directory ranking and reachability status are independent of sponsorship; commercial placements are explicitly labeled on-site.
+- Turnkey accounts & direct top-up reference: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-20) (WeChat ID: `Fi1oveafs`, nickname `2EU5`).
+
+## License
+
+MIT
